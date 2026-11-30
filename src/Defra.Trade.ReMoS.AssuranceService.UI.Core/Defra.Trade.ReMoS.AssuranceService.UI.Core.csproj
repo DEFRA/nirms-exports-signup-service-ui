@@ -1,4 +1,4 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
@@ -17,7 +17,8 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="Defra.Trade.Address.V1.ApiClient" Version="1.0.8" />
+    <PackageReference Include="Defra.Trade.Address.V1.ApiClient" Version="1.0.10" />
+    <PackageReference Include="RestSharp" Version="112.1.0" />
     <PackageReference Include="Defra.Trade.Common.Api" Version="3.0.2" />
     <PackageReference Include="Defra.Trade.Common.Security" Version="3.0.1" />
 	  <PackageReference Include="Defra.Trade.ReMoS.AssuranceService.Shared" Version="2.5.1-a" />

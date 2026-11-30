@@ -17,18 +17,15 @@ public static class RoutingExtensions
     /// <returns>IMvcBuilder</returns>
     public static IMvcBuilder AddCustomRouting(this IMvcBuilder builder)
     {
-        if (builder == null)
-        {
-            throw new ArgumentNullException(nameof(builder));
-        }
+        ArgumentNullException.ThrowIfNull(builder);
 
-        builder.Services.Configure(new Action<RazorPagesOptions>(options =>
+        builder.Services.Configure<RazorPagesOptions>(options =>
         {
             foreach (var (page, route) in Routes.RouteList)
             {
                 options.Conventions.AddPageRoute(page, route);
             }
-        }));
+        });
 
         return builder;
     }
