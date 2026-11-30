@@ -101,7 +101,7 @@ extends:
           -ReMoS:PasswordPage true
         pre: >-
           -APISettings:APIUrl "https://$(internalAPIMUrl)/trade-remos/v1"
-          -ExternalLinks:ManageAccountPage "https://your-account.cppre.cui.defra.gov.uk/management/account-management"
+          -ExternalLinks:ManageAccountPage "https://your-account.pre.cui.defra.gov.uk/management/account-management"
           -GoogleTagManager:ContainerId "GTM-PJBZ4J9H"
           -GoogleTagManager:MeasurementId "JHVKVL9M7R"
           -GoogleTagManager:Domain ".defra.cloud"
